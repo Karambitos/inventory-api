@@ -3,3 +3,11 @@
 
 # macOS
 .DS_Store
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Local SQLite database
+data/

@@ -4,6 +4,20 @@
 
 Write all project documents in English: specs, tickets, comments, ADRs, and the glossary.
 
+## Checks
+
+A change is done when all five pass:
+
+```sh
+npm test
+npm run typecheck
+npm run lint
+npm run format:check
+npm run build
+```
+
+Tests run on in-memory SQLite and need no running server or database file.
+
 ## Ticket workflow
 
 After `/implement`, the ticket waits for the user's review. Mark it done only when the user says the review passed. Then:
